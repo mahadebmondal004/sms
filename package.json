@@ -1,0 +1,17 @@
+{
+  "name": "educore-enterprise-erp",
+  "version": "1.0.0",
+  "description": "Multi-Branch SaaS School Management ERP (MERN Stack)",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install --workspace=backend && npm install --workspace=frontend",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "build:all": "npm run build --workspace=backend && npm run build --workspace=frontend"
+  },
+  "author": "EduCore Systems",
+  "license": "MIT"
+}
