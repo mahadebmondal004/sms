@@ -148,7 +148,7 @@ export default function ConfigDesk() {
     try {
       const tenantId = localStorage.getItem('tenantId');
       const branchId = localStorage.getItem('branchId');
-      const res = await fetch('http://localhost:5000/api/config/upload', {
+      const res = await fetch('/api/config/upload', {
         method: 'POST',
         headers: {
           ...(tenantId && { 'x-tenant-id': tenantId }),
